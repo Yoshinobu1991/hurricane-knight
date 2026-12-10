@@ -54,7 +54,8 @@ manual_team_expenses = [
     {"item": "2026/11/01 八里球場 VS 夢想家", "amount": -30},
     {"item": "2026/11/15 北大棒球場 VS PTT鄉民", "amount": -20},
     {"item": "2026/11/23 隊上M BALL購買", "amount": -1099},
-    {"item": "2026/11/22 八里國中球場 VS TFT", "amount": 10}
+    {"item": "2026/11/22 八里國中球場 VS TFT", "amount": 10},
+    {"item": "2026/11/29 北大 VS 卡吐司", "amount": -5}
 ]
 
 # 手動比賽紀錄
@@ -177,6 +178,28 @@ manual_games = [
             {"name": "藍凱翔", "fee": 275},
             {"name": "陳乙嘉", "fee": 275},
             {"name": "顏嘉宏", "fee": 275}
+        ]
+    },
+    {
+        "date": "11/29",
+        "opponent": "北大 VS 卡吐司",
+        "totalCost": 3950,
+        "adultFee": 330,
+        "participants": [
+            {"name": "廖述博", "fee": 150},
+            {"name": "陳麟昇", "fee": 165},
+            {"name": "林政豪", "fee": 165},
+            {"name": "古佳叡", "fee": 165},
+            {"name": "莊晨鴻", "fee": 330},
+            {"name": "劉信宏", "fee": 330},
+            {"name": "張軒齊", "fee": 330},
+            {"name": "蕭喬駿", "fee": 330},
+            {"name": "黃浩勝", "fee": 330},
+            {"name": "徐嘉宏", "fee": 330},
+            {"name": "林傳偉", "fee": 330},
+            {"name": "吳英信", "fee": 330},
+            {"name": "蔡允信", "fee": 330},
+            {"name": "陳國嵐", "fee": 330}
         ]
     }
 ]

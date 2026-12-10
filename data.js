@@ -26,7 +26,7 @@ const teamData = {
             "number": "9",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1499,
+            "balance": 1169,
             "topUp": "2026/11/10               <span class='text-green-600'>$2000</span>"
         },
         {
@@ -44,7 +44,7 @@ const teamData = {
             "number": "12",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1659,
+            "balance": 1329,
             "topUp": "2026/09/03               <span class='text-green-600'>$1500</span><br>2026/11/23               <span class='text-green-600'>$1099</span>"
         },
         {
@@ -53,7 +53,7 @@ const teamData = {
             "number": "12",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1317,
+            "balance": 987,
             "topUp": ""
         },
         {
@@ -62,7 +62,7 @@ const teamData = {
             "number": "13",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 2023,
+            "balance": 1858,
             "topUp": "2026/10/29               <span class='text-green-600'>$2000</span>"
         },
         {
@@ -98,7 +98,7 @@ const teamData = {
             "number": "17",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 2175,
+            "balance": 1845,
             "topUp": "2026/09/01               <span class='text-green-600'>$2000</span><br>2026/11/21               <span class='text-green-600'>$2000</span>"
         },
         {
@@ -107,7 +107,7 @@ const teamData = {
             "number": "18",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1059,
+            "balance": 729,
             "topUp": "2026/09/01               <span class='text-green-600'>$100</span>"
         },
         {
@@ -143,7 +143,7 @@ const teamData = {
             "number": "28",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 995,
+            "balance": 665,
             "topUp": ""
         },
         {
@@ -170,7 +170,7 @@ const teamData = {
             "number": "40",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1620,
+            "balance": 1455,
             "topUp": "2026/10/27               <span class='text-green-600'>$2000</span>"
         },
         {
@@ -179,7 +179,7 @@ const teamData = {
             "number": "43",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 966,
+            "balance": 636,
             "topUp": "2026/11/25               <span class='text-green-600'>$1000</span>"
         },
         {
@@ -206,7 +206,7 @@ const teamData = {
             "number": "66",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 954,
+            "balance": 789,
             "topUp": ""
         },
         {
@@ -224,7 +224,7 @@ const teamData = {
             "number": "71",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 806,
+            "balance": 476,
             "topUp": ""
         },
         {
@@ -251,7 +251,7 @@ const teamData = {
             "number": "78",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1472,
+            "balance": 1142,
             "topUp": ""
         },
         {
@@ -260,7 +260,7 @@ const teamData = {
             "number": "83",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 1067,
+            "balance": 737,
             "topUp": ""
         },
         {
@@ -332,7 +332,7 @@ const teamData = {
             "number": "98",
             "isStudent": true,
             "initialBalance": 1500,
-            "balance": 150,
+            "balance": 0,
             "topUp": ""
         }
     ],
@@ -1200,6 +1200,70 @@ const teamData = {
                     "fee": 275
                 }
             ]
+        },
+        {
+            "date": "11/29",
+            "opponent": "北大 VS 卡吐司",
+            "totalCost": 3950,
+            "adultFee": 330,
+            "participants": [
+                {
+                    "name": "廖述博",
+                    "fee": 150
+                },
+                {
+                    "name": "陳麟昇",
+                    "fee": 165
+                },
+                {
+                    "name": "林政豪",
+                    "fee": 165
+                },
+                {
+                    "name": "古佳叡",
+                    "fee": 165
+                },
+                {
+                    "name": "莊晨鴻",
+                    "fee": 330
+                },
+                {
+                    "name": "劉信宏",
+                    "fee": 330
+                },
+                {
+                    "name": "張軒齊",
+                    "fee": 330
+                },
+                {
+                    "name": "蕭喬駿",
+                    "fee": 330
+                },
+                {
+                    "name": "黃浩勝",
+                    "fee": 330
+                },
+                {
+                    "name": "徐嘉宏",
+                    "fee": 330
+                },
+                {
+                    "name": "林傳偉",
+                    "fee": 330
+                },
+                {
+                    "name": "吳英信",
+                    "fee": 330
+                },
+                {
+                    "name": "蔡允信",
+                    "fee": 330
+                },
+                {
+                    "name": "陳國嵐",
+                    "fee": 330
+                }
+            ]
         }
     ],
     "teamFeeRecords": [
@@ -1585,6 +1649,10 @@ const teamData = {
         {
             "item": "2026/11/22 八里國中球場 VS TFT",
             "amount": 10
+        },
+        {
+            "item": "2026/11/29 北大 VS 卡吐司",
+            "amount": -5
         }
     ]
 };
