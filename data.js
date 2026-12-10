@@ -314,8 +314,8 @@ const teamData = {
             "number": "66",
             "isStudent": true,
             "initialBalance": 1500,
-            "balance": -150,
-            "topUp": ""
+            "balance": 850,
+            "topUp": "2026/11/25               <span class='text-green-600'>$1000</span>"
         },
         {
             "id": 35,
@@ -1423,8 +1423,8 @@ const teamData = {
             "name": "林奕傑",
             "number": "66",
             "teamFee": 0,
-            "storedValue": 1500,
-            "topUp": "",
+            "storedValue": 2500,
+            "topUp": "2026/11/25               <span class='text-green-600'>$1000</span>",
             "status": "已繳納",
             "isStudent": false
         },
