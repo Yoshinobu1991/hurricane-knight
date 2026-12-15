@@ -107,8 +107,8 @@ const teamData = {
             "number": "18",
             "isStudent": false,
             "initialBalance": 2000,
-            "balance": 411,
-            "topUp": "2026/09/01               <span class='text-green-600'>$100</span>"
+            "balance": 2411,
+            "topUp": "2026/09/01               <span class='text-green-600'>$100</span><br>2026/12/15               <span class='text-green-600'>$2000</span>"
         },
         {
             "id": 7,
@@ -1442,8 +1442,8 @@ const teamData = {
             "name": "蔡允信",
             "number": "18",
             "teamFee": 1000,
-            "storedValue": 2100,
-            "topUp": "2026/09/01               <span class='text-green-600'>$100</span>",
+            "storedValue": 4100,
+            "topUp": "2026/09/01               <span class='text-green-600'>$100</span><br>2026/12/15               <span class='text-green-600'>$2000</span>",
             "status": "已繳納",
             "isStudent": false
         },
